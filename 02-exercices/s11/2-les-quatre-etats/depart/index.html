@@ -1,0 +1,10 @@
+﻿<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Laboratoire — les quatre états</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><p class="eyebrow">Atelier ICT 291 · Fetch</p><h1>Les quatre états</h1><p>Choisis un scénario et observe l’interface, la console et l’onglet Réseau.</p></header>
+<main><section class="panel"><h2>Scénarios de test</h2><div class="buttons">
+<button data-test="slow">1 · data.json (chargement lent)</button><button data-test="nocatch">2 · fichier absent, sans catch</button><button data-test="catch">3 · fichier absent, avec catch</button><button data-test="ok">4 · fichier absent, contrôle reponse.ok</button><button data-test="broken">5 · casse.json</button><button data-test="empty">6 · vide.json, sans contrôle du vide</button>
+</div><div id="resultat" aria-live="polite" aria-busy="false"><p class="hint">Lance un scénario pour commencer.</p></div></section>
+<section class="notes"><h2>À observer</h2><p>Ouvre les outils de développement (F12), puis regarde <strong>Console</strong> et <strong>Réseau</strong>. Pour le premier scénario, ralentis le réseau sur « Fast 3G ».</p><p>Le scénario 2 ne gère volontairement pas l’erreur : le message de chargement reste affiché. Les scénarios 3 et 4 montrent deux manières de gérer un fichier absent.</p></section></main>
+<script src="app.js"></script></body></html>

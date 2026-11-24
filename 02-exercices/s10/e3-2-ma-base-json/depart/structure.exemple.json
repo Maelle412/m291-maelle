@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "titre": "Les Bains des Pâquis",
+    "commune": "Genève",
+    "description": "Lieu de vie et de baignade incontournable face au jet d'eau.",
+    "prixMoyen": 2.00,
+    "estOuvert": true,
+    "tags": ["baignade", "terrasse", "populaire"],
+    "image": "images/paquis.jpg"
+  },
+  {
+    "id": 2,
+    "titre": "Médiathèque du Flon",
+    "commune": "Lausanne",
+    "description": "Espace de travail silencieux et ressources numériques au cœur du quartier.",
+    "prixMoyen": 0.00,
+    "estOuvert": true,
+    "tags": ["calme", "wifi", "etudes"],
+    "image": "images/flon.jpg"
+  },
+  {
+    "id": 3,
+    "titre": "Château de Grandson",
+    "commune": "Grandson",
+    "description": "Forteresse médiévale au bord du lac avec parcours interactif et armurerie.",
+    "prixMoyen": 12.00,
+    "estOuvert": false,
+    "tags": ["histoire", "famille", "lac"],
+    "image": "images/grandson.jpg"
+  },
+  {
+    "id": 4,
+    "titre": "Café des Artisans",
+    "commune": "Vevey",
+    "description": "Bistrot convivial proposant des produits du terroir et petite terrasse ombragée.",
+    "prixMoyen": 18.50,
+    "estOuvert": true,
+    "tags": ["terroir", "terrasse", "convivial"],
+    "image": "images/artisans.jpg"
+  },
+  {
+    "id": 5,
+    "titre": "Musée International d'Horlogerie",
+    "commune": "La Chaux-de-Fonds",
+    "description": "Voyage fascinant au cœur de la mesure du temps et des trésors de l'horlogerie suisse.",
+    "prixMoyen": 15.00,
+    "estOuvert": true,
+    "tags": ["culture", "patrimoine", "technique"],
+    "image": "images/mih.jpg"
+  }
+]

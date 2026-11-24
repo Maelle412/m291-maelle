@@ -1,0 +1,53 @@
+/* 1. Hover bouton — A → B tout seul */
+.bouton {
+  background: var(--accent);
+  color: #fff;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+.bouton:hover, .bouton:focus-visible {
+  background: var(--encre);
+  transform: translateY(-1px);
+}
+
+/* 2. Fondu des cartes */
+@keyframes fondu {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: none; }
+}
+.carte {
+  animation: fondu 0.2s ease;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.carte:hover, .carte:focus-visible {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* 3. Feedback clic : une classe ajoutée 300 ms par JS */
+.bouton.pris {
+  transform: scale(0.97);
+}
+
+/* 4. Skeleton */
+@keyframes pulse {
+  from { opacity: 0.5; }
+  to   { opacity: 1; }
+}
+.squelette {
+  height: 6rem;
+  background: #e2e8f0;
+  border-radius: 8px;
+  animation: pulse 0.8s ease alternate infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+
+  .bouton:hover, .bouton:focus-visible, .bouton.pris,
+  .carte:hover, .carte:focus-visible {
+    transform: none !important;
+  }
+}

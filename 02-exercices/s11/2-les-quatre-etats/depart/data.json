@@ -1,0 +1,273 @@
+﻿[
+  {
+    "id": 1,
+    "nom": "CafÃ© de la Gare",
+    "quartier": "Centre",
+    "ouvert": true,
+    "bruit": 2,
+    "resume": "Grandes tables, prises Ã©lectriques, ferme Ã  22 h.",
+    "horaire": "Tous les jours, 6 h â€“ 22 h"
+  },
+  {
+    "id": 2,
+    "nom": "Salle 204",
+    "quartier": "Ã‰cole",
+    "ouvert": false,
+    "bruit": 1,
+    "resume": "Salle de projet, ouverte les soirs de cours.",
+    "horaire": "Lundi et jeudi, 18 h â€“ 21 h"
+  },
+  {
+    "id": 3,
+    "nom": "BibliothÃ¨que du Parc",
+    "quartier": "Bellevaux",
+    "ouvert": true,
+    "bruit": 1,
+    "resume": "Silence demandÃ©, wifi, places prÃ¨s des fenÃªtres.",
+    "horaire": "Lundi â€“ samedi, 10 h â€“ 20 h"
+  },
+  {
+    "id": 4,
+    "nom": "Laverie des Mouettes",
+    "quartier": "Ouchy",
+    "ouvert": true,
+    "bruit": 3,
+    "resume": "Machines qui tournent, bancs, prise sous le comptoir.",
+    "horaire": "Tous les jours, 7 h â€“ 23 h"
+  },
+  {
+    "id": 5,
+    "nom": "Salle d'attente de la gare",
+    "quartier": "Centre",
+    "ouvert": true,
+    "bruit": 4,
+    "resume": "ChauffÃ©e, annonces frÃ©quentes, ouverte tard.",
+    "horaire": "Tous les jours, 5 h â€“ 1 h"
+  },
+  {
+    "id": 6,
+    "nom": "Maison de quartier des Faverges",
+    "quartier": "Chailly",
+    "ouvert": false,
+    "bruit": 2,
+    "resume": "Ateliers le mercredi, sinon trÃ¨s calme.",
+    "horaire": "Mardi â€“ vendredi, 14 h â€“ 20 h"
+  },
+  {
+    "id": 7,
+    "nom": "Espace jeunes du Vallon",
+    "quartier": "Vallon",
+    "ouvert": true,
+    "bruit": 3,
+    "resume": "CanapÃ©s, jeux de sociÃ©tÃ©, animateur prÃ©sent.",
+    "horaire": "Mercredi â€“ samedi, 15 h â€“ 22 h"
+  },
+  {
+    "id": 8,
+    "nom": "Hall du centre sportif",
+    "quartier": "Malley",
+    "ouvert": true,
+    "bruit": 4,
+    "resume": "Bancs, distributeur d'eau, bruit des matchs.",
+    "horaire": "Tous les jours, 8 h â€“ 22 h 30"
+  },
+  {
+    "id": 9,
+    "nom": "Salle d'Ã©tude du Gymnase",
+    "quartier": "BÃ©thusy",
+    "ouvert": false,
+    "bruit": 1,
+    "resume": "RÃ©servÃ©e aux Ã©lÃ¨ves, tables individuelles.",
+    "horaire": "Lundi â€“ vendredi, 7 h 30 â€“ 18 h"
+  },
+  {
+    "id": 10,
+    "nom": "Galerie couverte du Flon",
+    "quartier": "Flon",
+    "ouvert": true,
+    "bruit": 3,
+    "resume": "AbritÃ©e, Ã©clairÃ©e, musique dans les commerces.",
+    "horaire": "Tous les jours, 8 h â€“ 0 h"
+  },
+  {
+    "id": 11,
+    "nom": "Jardin du MusÃ©e",
+    "quartier": "Montbenon",
+    "ouvert": false,
+    "bruit": 1,
+    "resume": "Bancs Ã  l'ombre, fermÃ© quand il pleut.",
+    "horaire": "Mai â€“ septembre, 10 h â€“ 19 h"
+  },
+  {
+    "id": 12,
+    "nom": "Kiosque de la Riponne",
+    "quartier": "Riponne",
+    "ouvert": true,
+    "bruit": 3,
+    "resume": "Petite terrasse couverte, passage du marchÃ©.",
+    "horaire": "Lundi â€“ samedi, 6 h 30 â€“ 21 h"
+  },
+  {
+    "id": 13,
+    "nom": "Salle polyvalente de PrÃ©laz",
+    "quartier": "PrÃ©laz",
+    "ouvert": false,
+    "bruit": 2,
+    "resume": "Ouverte pour les rÃ©pÃ©titions du chÅ“ur.",
+    "horaire": "Mardi, 19 h â€“ 22 h"
+  },
+  {
+    "id": 14,
+    "nom": "Coin lecture de la Poste",
+    "quartier": "Sous-Gare",
+    "ouvert": true,
+    "bruit": 2,
+    "resume": "Trois fauteuils, journaux du jour.",
+    "horaire": "Lundi â€“ vendredi, 8 h â€“ 19 h"
+  },
+  {
+    "id": 15,
+    "nom": "Atelier vÃ©lo solidaire",
+    "quartier": "SÃ©beillon",
+    "ouvert": false,
+    "bruit": 3,
+    "resume": "Outils en libre-service, conseils le samedi.",
+    "horaire": "Samedi, 10 h â€“ 16 h"
+  },
+  {
+    "id": 16,
+    "nom": "LudothÃ¨que des Boveresses",
+    "quartier": "Boveresses",
+    "ouvert": true,
+    "bruit": 3,
+    "resume": "Jeux Ã  emprunter, tables pour jouer sur place.",
+    "horaire": "Mercredi et samedi, 14 h â€“ 18 h"
+  },
+  {
+    "id": 17,
+    "nom": "Pavillon du lac",
+    "quartier": "Vidy",
+    "ouvert": false,
+    "bruit": 2,
+    "resume": "Vue sur l'eau, vent frÃ©quent, aucune prise.",
+    "horaire": "Avril â€“ octobre, 9 h â€“ 20 h"
+  },
+  {
+    "id": 18,
+    "nom": "Salle de lecture de l'UniversitÃ©",
+    "quartier": "Dorigny",
+    "ouvert": true,
+    "bruit": 1,
+    "resume": "Ouverte au public, carte non requise le soir.",
+    "horaire": "Lundi â€“ vendredi, 8 h â€“ 22 h"
+  },
+  {
+    "id": 19,
+    "nom": "Hall du cinÃ©ma Capitole",
+    "quartier": "Centre",
+    "ouvert": true,
+    "bruit": 3,
+    "resume": "Banquettes, file d'attente avant les sÃ©ances.",
+    "horaire": "Tous les jours, 13 h â€“ 23 h"
+  },
+  {
+    "id": 20,
+    "nom": "Maison de quartier de la Pontaise",
+    "quartier": "Pontaise",
+    "ouvert": true,
+    "bruit": 2,
+    "resume": "Salle commune, wifi, thÃ© offert le jeudi.",
+    "horaire": "Lundi â€“ vendredi, 16 h â€“ 21 h"
+  },
+  {
+    "id": 21,
+    "nom": "Banc couvert de la CitÃ©",
+    "quartier": "CitÃ©",
+    "ouvert": true,
+    "bruit": 1,
+    "resume": "Sous les arcades, Ã©clairÃ© toute la nuit.",
+    "horaire": "Toujours accessible"
+  },
+  {
+    "id": 22,
+    "nom": "Salle informatique du Centre de formation",
+    "quartier": "Malley",
+    "ouvert": false,
+    "bruit": 2,
+    "resume": "Postes en libre accÃ¨s pour les apprentis.",
+    "horaire": "Lundi â€“ jeudi, 17 h â€“ 20 h"
+  },
+  {
+    "id": 23,
+    "nom": "Galerie du MusÃ©e d'art",
+    "quartier": "Plateforme 10",
+    "ouvert": true,
+    "bruit": 1,
+    "resume": "EntrÃ©e libre le premier samedi du mois.",
+    "horaire": "Mardi â€“ dimanche, 10 h â€“ 18 h"
+  },
+  {
+    "id": 24,
+    "nom": "Terrasse de la piscine couverte",
+    "quartier": "Mon-Repos",
+    "ouvert": false,
+    "bruit": 4,
+    "resume": "Bruit des plongeons, chaud mÃªme en hiver.",
+    "horaire": "Lundi â€“ samedi, 7 h â€“ 21 h"
+  },
+  {
+    "id": 25,
+    "nom": "Espace coworking associatif",
+    "quartier": "SÃ©velin",
+    "ouvert": true,
+    "bruit": 2,
+    "resume": "Places Ã  la journÃ©e, cafÃ© en libre-service.",
+    "horaire": "Lundi â€“ vendredi, 8 h â€“ 22 h"
+  },
+  {
+    "id": 26,
+    "nom": "Salle d'attente de l'hÃ´pital de jour",
+    "quartier": "Bugnon",
+    "ouvert": true,
+    "bruit": 2,
+    "resume": "Calme, lumiÃ¨re forte, rÃ©servÃ©e aux visiteurs.",
+    "horaire": "Tous les jours, 8 h â€“ 20 h"
+  },
+  {
+    "id": 27,
+    "nom": "Chapelle ouverte de Saint-Jean",
+    "quartier": "Cour",
+    "ouvert": false,
+    "bruit": 1,
+    "resume": "Silence absolu, bancs en bois.",
+    "horaire": "Samedi et dimanche, 9 h â€“ 17 h"
+  },
+  {
+    "id": 28,
+    "nom": "Hall de la patinoire",
+    "quartier": "Malley",
+    "ouvert": true,
+    "bruit": 5,
+    "resume": "Musique forte, gradins chauffÃ©s.",
+    "horaire": "Octobre â€“ mars, 9 h â€“ 22 h"
+  },
+  {
+    "id": 29,
+    "nom": "Salon de la bibliothÃ¨que jeunesse",
+    "quartier": "Chauderon",
+    "ouvert": true,
+    "bruit": 2,
+    "resume": "Poufs, BD, enfants l'aprÃ¨s-midi.",
+    "horaire": "Mardi â€“ samedi, 10 h â€“ 19 h"
+  },
+  {
+    "id": 30,
+    "nom": "Local des scouts de Montoie",
+    "quartier": "Montoie",
+    "ouvert": false,
+    "bruit": 3,
+    "resume": "Grande salle, ouverte les soirs de rÃ©union.",
+    "horaire": "Vendredi, 18 h 30 â€“ 21 h 30"
+  }
+]
+

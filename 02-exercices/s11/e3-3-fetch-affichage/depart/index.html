@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Découvrez des lieux à visiter en Suisse romande.">
+  <title>Lieux à découvrir — Suisse romande</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <p class="surtitre">Carnet de découvertes</p>
+    <h1>Des lieux à découvrir</h1>
+    <p class="intro">Quelques adresses choisies pour explorer la Suisse romande.</p>
+  </header>
+  <main>
+    <section aria-labelledby="titre-lieux">
+      <div class="section-entete">
+        <div><p class="surtitre">La sélection</p><h2 id="titre-lieux">Nos adresses</h2></div>
+        <span class="repere">Suisse romande</span>
+      </div>
+      <label for="recherche">Rechercher un lieu</label>
+      <input type="search" id="recherche" placeholder="Ex: Lausanne, terrasse…">
+      <div id="liste-cartes" class="grille" aria-live="polite" aria-busy="true">
+        <p class="etat-chargement">Chargement des données en cours...</p>
+      </div>
+    </section>
+    <form id="form-contact">
+      <label for="champ-nom">Votre nom</label>
+      <input id="champ-nom" type="text" required>
+      <label for="champ-message">Votre message</label>
+      <textarea id="champ-message" required></textarea>
+      <button type="submit">Envoyer</button>
+      <p id="confirmation" hidden>Merci, votre message a bien été enregistré.</p>
+    </form>
+  </main>
+  <footer><p>Un petit guide pour prendre le temps de découvrir.</p></footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

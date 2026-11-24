@@ -1,0 +1,30 @@
+[
+  {
+    "titre": "Les bains de Lavey",
+    "commune": "Lavey-les-Bains · Vaud",
+    "description": "Une pause bien-être au pied des Alpes, dans des eaux naturellement chaudes.",
+    "prixMoyen": 35,
+    "estOuvert": true
+  },
+  {
+    "titre": "Le château de Chillon",
+    "commune": "Veytaux · Vaud",
+    "description": "Un château médiéval posé au bord du Léman, entre lac et montagnes.",
+    "prixMoyen": 15,
+    "estOuvert": true
+  },
+  {
+    "titre": "Les mines de sel",
+    "commune": "Bex · Vaud",
+    "description": "Un parcours souterrain pour découvrir l'histoire du sel des Alpes.",
+    "prixMoyen": 29,
+    "estOuvert": false
+  },
+  {
+    "titre": "Les gorges de l'Areuse",
+    "commune": "Val-de-Travers · Neuchâtel",
+    "description": "Un sentier spectaculaire suit la rivière entre falaises et forêt.",
+    "prixMoyen": 0,
+    "estOuvert": true
+  }
+]
