@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>SHOP!!!</title>
+<style>
+*{box-sizing:border-box}
+body{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem;font-family:Arial,Helvetica,sans-serif;background:#f4f1ea;color:#000;line-height:1.5}
+h1{margin:0;color:#000;font-size:2.25rem}
+h2{margin:.25rem 0 1.25rem;color:#000;font-size:1.3rem}
+p{font-size:1rem}
+.prix,.old{color:#000;font-weight:700}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+a,button{display:inline-flex;align-items:center;justify-content:center;min-height:2.75rem;padding:.65rem 1rem;font:700 1rem Arial,Helvetica,sans-serif;border:2px solid #1f2937;border-radius:.35rem;cursor:pointer;text-decoration:none}
+a{background:#fff;color:#000}
+button{background:#1f2937;color:#fff}
+a:hover,a:focus-visible{background:#e5e7eb;outline:3px solid #60a5fa;outline-offset:2px}
+button:hover,button:focus-visible{background:#374151;outline:3px solid #60a5fa;outline-offset:2px}
+#message{min-height:1.5rem;margin-top:1rem;font-weight:700}
+</style></head>
+<body>
+<h1>SOLDES</h1>
+<h2>Achetez</h2>
+<p>Les articles <span class="prix">en promo</span> et les <span class="old">normaux</span> sont clairement présentés. Les prix et conditions sont indiqués avant l’achat.</p>
+<div class="actions">
+  <a href="#details" id="details-link">Voir les détails</a>
+  <button type="button" id="buy">Ajouter au panier</button>
+  <a href="#message" id="info-link">Informations</a>
+</div>
+<p id="message" role="status" aria-live="polite"></p>
+<section id="details" hidden>
+  <h2>Détails de la promotion</h2>
+  <p>Les promotions sont valables aujourd’hui, dans la limite des stocks disponibles.</p>
+</section>
+<script>
+const message=document.getElementById("message");
+document.getElementById("buy").addEventListener("click",function(){
+  message.textContent="Article ajouté au panier.";
+});
+document.getElementById("details-link").addEventListener("click",function(){
+  document.getElementById("details").hidden=false;
+});
+document.getElementById("info-link").addEventListener("click",function(){
+  message.textContent="Les prix affichés sont indiqués en francs suisses.";
+});
+</script>
+</body></html>

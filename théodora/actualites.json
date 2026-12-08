@@ -1,34 +1,70 @@
 [
     {
+        "id": "fashion-designa",
         "titre":  "Fashion Designa : les références cachées du clip",
         "categorie":  "clip",
         "resume":  "Mondrian, Warhol, Ocelot : décrypter l\u0027univers visuel.",
         "date":  "2025-06-04",
         "dureeLectureMinutes":  3,
-        "page":  "article.html"
+        "page":  "article.html",
+        "image": "img/fashion desgna.jpg",
+        "lede": "Pour « Fashion Designa », Théodora s\u0027est entourée de Melchior Leroux : silhouettes en ombres découpées, aplats colorés et clins d\u0027œil à l\u0027histoire de l\u0027art.",
+        "tags": ["Ocelot", "Warhol", "Mondrian", "Dali"],
+        "paragraphes": [
+            "Dévoilé le 4 juin 2025, le clip a vite été salué pour son inventivité. Son esthétique s\u0027inspire du cinéma de Michel Ocelot, le créateur de Kirikou, avec des personnages en ombre chinoise comme dans Azur et Asmar.",
+            "Les aplats de couleur et les formes géométriques rappellent aussi les compositions de Mondrian, tandis que certains portraits jouent avec les codes du pop art de Warhol.",
+            "Chaque plan compose ainsi un petit tableau, entre références familières et univers singulier."
+        ]
     },
     {
+        "id": "mega-bbl",
         "titre":  "MEGA BBL : la réédition et ses invités",
         "categorie":  "album",
         "resume":  "Les nouvelles collaborations et les morceaux à redécouvrir.",
         "date":  "2025-05-28",
         "dureeLectureMinutes":  4,
-        "page":  "article.html"
+        "page":  "article.html",
+        "image": "img/megabbl.jpg",
+        "lede": "La réédition de MEGA BBL fait évoluer l\u0027univers de l\u0027album avec de nouvelles collaborations et des morceaux qui prennent une autre dimension.",
+        "tags": ["MEGA BBL", "Réédition", "Collaborations", "Théodora"],
+        "paragraphes": [
+            "La réédition rassemble plusieurs invités sur des titres inédits ou retravaillés. Chaque collaboration apporte une couleur différente tout en conservant l\u0027énergie reconnaissable de Théodora.",
+            "Les morceaux déjà connus gagnent parfois de nouveaux arrangements, des textes supplémentaires ou des ambiances plus travaillées.",
+            "Cette version permet aux auditeurs de redécouvrir MEGA BBL dans son ensemble, entre mélodies directes et surprises musicales."
+        ]
     },
     {
+        "id": "univers-lune",
         "titre":  "Un univers entre lune et étoiles",
         "categorie":  "live",
         "resume":  "Dans les coulisses de la scénographie et des lumières.",
         "date":  "2025-05-18",
         "dureeLectureMinutes":  2,
-        "page":  "article.html"
+        "page":  "article.html",
+        "image": "img/lune.jpg",
+        "lede": "Sur scène, les lumières, les projections et les silhouettes donnent à la tournée de Théodora un univers onirique entre lune et étoiles.",
+        "tags": ["Concert", "Scénographie", "Lumières", "Tournée"],
+        "paragraphes": [
+            "La tournée construit une atmosphère progressive grâce à des jeux de lumière bleus, violets et argentés. Les images en fond accompagnent les changements de rythme.",
+            "Les décors restent sobres afin de laisser toute la place à la voix et aux mouvements de Théodora sur scène.",
+            "Chaque passage reprend des motifs célestes qui donnent au spectacle une unité visuelle, du début jusqu\u0027au rappel."
+        ]
     },
     {
+        "id": "revelation-feminine",
         "titre":  "Révélation féminine sur scène",
         "categorie":  "live",
         "resume":  "Retour sur une performance pleine d\u0027énergie.",
         "date":  "2025-05-10",
         "dureeLectureMinutes":  3,
-        "page":  "article.html"
+        "page":  "article.html",
+        "image": "img/flammes.jpg",
+        "lede": "Lors de cette performance, Théodora a livré une présence scénique intense portée par l\u0027énergie du public.",
+        "tags": ["Live", "Scène", "Performance", "Théodora"],
+        "paragraphes": [
+            "La prestation s\u0027appuie sur une mise en scène directe et dynamique. Les enchaînements entre les titres maintiennent une forte énergie du début à la fin.",
+            "Le public participe aussi à la construction du moment, notamment lors des refrains les plus connus.",
+            "Cette révélation sur scène confirme la capacité de Théodora à transformer ses morceaux en expériences vivantes et collectives."
+        ]
     }
 ]

@@ -22,6 +22,100 @@ document.addEventListener("DOMContentLoaded", () => {
     day: "numeric", month: "long", year: "numeric"
   }).format(new Date(`${date}T12:00:00`));
 
+  const loadArticle = async () => {
+    const articleContainer = document.querySelector(".article-main");
+    if (!articleContainer) return;
+
+    const categoryLabels = { clip: "Clip", album: "Album", live: "Live" };
+    const articleId = new URLSearchParams(window.location.search).get("id");
+
+    try {
+      const response = await fetch("actualites.json");
+      if (!response.ok) throw new Error(`Erreur HTTP ${response.status}`);
+      const articles = await response.json();
+      const article = articles.find((item) => item.id === articleId) || articles[0];
+      if (!article) throw new Error("Aucune actualité disponible");
+
+      const relatedStories = document.querySelector("#related-stories");
+      if (relatedStories) {
+        const otherArticles = articles
+          .filter((item) => item.id !== article.id && item.page === "article.html")
+          .slice(0, 2);
+        relatedStories.replaceChildren(...otherArticles.map((relatedArticle) => {
+          const link = document.createElement("a");
+          link.className = "side-story";
+          link.href = `${relatedArticle.page}?id=${encodeURIComponent(relatedArticle.id || "")}`;
+
+          const artwork = document.createElement("span");
+          artwork.className = "side-art";
+          artwork.setAttribute("aria-hidden", "true");
+          const image = document.createElement("img");
+          image.src = relatedArticle.image || "img/theodora.jpg";
+          image.alt = "";
+          if (relatedArticle.id === "univers-lune") image.classList.add("moon-preview");
+          artwork.appendChild(image);
+
+          const copy = document.createElement("span");
+          copy.className = "side-copy";
+          const category = document.createElement("span");
+          category.className = `category ${relatedArticle.categorie === "live" ? "category-blue" : ""}`;
+          category.textContent = categoryLabels[relatedArticle.categorie] || "Actualité";
+          const title = document.createElement("span");
+          title.className = "side-title";
+          title.textContent = relatedArticle.titre || "Actualité";
+          const date = document.createElement("span");
+          date.className = "side-date";
+          date.textContent = `${category.textContent} · ${relatedArticle.dureeLectureMinutes} min`;
+          copy.append(category, title, date);
+
+          const arrow = document.createElement("span");
+          arrow.className = "story-arrow";
+          arrow.setAttribute("aria-hidden", "true");
+          arrow.textContent = "↗";
+          link.append(artwork, copy, arrow);
+          return link;
+        }));
+      }
+
+      const currentIndex = articles.findIndex((item) => item.id === article.id);
+      const nextArticle = articles[(currentIndex + 1) % articles.length];
+      const nextLink = document.querySelector("#article-suivant");
+      if (nextLink && nextArticle?.page) {
+        nextLink.href = `${nextArticle.page}?id=${encodeURIComponent(nextArticle.id || "")}`;
+      }
+
+      const articleImage = document.querySelector("#article-image");
+      articleImage.src = article.image || "img/theodora.jpg";
+      articleImage.classList.toggle("moon-preview", article.id === "univers-lune");
+      articleImage.closest(".article-visual").classList.toggle("article-visual-square", article.id === "mega-bbl");
+      document.querySelector("#article-category").textContent = categoryLabels[article.categorie] || "Actualité";
+      document.querySelector("#article-category").className = `category ${article.categorie === "live" ? "category-blue" : ""}`;
+      document.querySelector("#article-title").textContent = article.titre;
+      document.querySelector("#article-meta").textContent = `${formatDate(article.date)} · ${article.dureeLectureMinutes} min de lecture`;
+      document.querySelector("#article-lede").textContent = article.lede || article.resume;
+
+      const tags = document.querySelector("#article-tags");
+      tags.replaceChildren(...(article.tags || []).map((tag) => {
+        const element = document.createElement("span");
+        element.textContent = tag;
+        return element;
+      }));
+
+      const paragraphes = document.querySelector("#article-paragraphes");
+      paragraphes.replaceChildren(...(article.paragraphes || []).map((text) => {
+        const element = document.createElement("p");
+        element.textContent = text;
+        return element;
+      }));
+
+      document.title = `${article.titre} — Théodora`;
+    } catch (error) {
+      console.error("Impossible de charger l'article :", error);
+      document.querySelector("#article-title").textContent = "Article indisponible";
+      document.querySelector("#article-lede").textContent = "Cette actualité n’a pas pu être chargée.";
+    }
+  };
+
   const createStateMessage = (message, className, role = "status") => {
     const element = document.createElement("p");
     element.className = `news-state ${className}`;
@@ -40,11 +134,9 @@ document.addEventListener("DOMContentLoaded", () => {
       return;
     }
 
-    const illustrations = ["art-mondrian", "art-lips", "art-moon", "art-stage"];
     const categoryLabels = { clip: "Clip", album: "Album", live: "Live" };
-    const cards = articles.map((article, index) => {
+    const cards = articles.map((article) => {
       const category = categoryLabels[article.categorie] ? article.categorie : "clip";
-      const art = illustrations[index % illustrations.length];
       const duration = Number(article.dureeLectureMinutes);
       const readTime = Number.isFinite(duration) ? `${duration} min de lecture` : "Actualité";
       const card = document.createElement("article");
@@ -52,9 +144,12 @@ document.addEventListener("DOMContentLoaded", () => {
       card.dataset.category = category;
 
       const illustration = document.createElement("div");
-      illustration.className = `news-card-art ${art}`;
-      illustration.setAttribute("aria-hidden", "true");
-      if (art !== "art-mondrian") illustration.appendChild(document.createElement("span"));
+      illustration.className = "news-card-art";
+      const image = document.createElement("img");
+      image.src = article.image || "img/theodora.jpg";
+      image.alt = "";
+      if (article.id === "univers-lune") image.classList.add("moon-preview");
+      illustration.appendChild(image);
 
       const copy = document.createElement("div");
       copy.className = "news-card-copy";
@@ -74,7 +169,7 @@ document.addEventListener("DOMContentLoaded", () => {
       copy.append(categoryBadge, title, summary, meta);
       if (article.page === "article.html") {
         const link = document.createElement("a");
-        link.href = article.page;
+        link.href = `${article.page}?id=${encodeURIComponent(article.id || "")}`;
         link.append(illustration, copy);
         card.appendChild(link);
       } else {
@@ -153,6 +248,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (event.target.closest(".news-retry")) loadNews();
   });
   loadNews();
+  loadArticle();
 
   if (proposalForm) {
     proposalForm.addEventListener("submit", (event) => {
@@ -189,7 +285,8 @@ document.addEventListener("DOMContentLoaded", () => {
         resume: "Proposée par un lecteur, à vérifier.",
         date,
         dureeLectureMinutes: 1,
-        page: null
+        page: null,
+        image: "img/theodora.jpg"
       });
       renderNews(allNews);
       proposalForm.reset();
