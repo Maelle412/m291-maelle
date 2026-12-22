@@ -18,9 +18,12 @@ document.addEventListener("DOMContentLoaded", () => {
   const proposalForm = document.querySelector("#proposer");
   let allNews = [];
 
-  const formatDate = (date) => new Intl.DateTimeFormat("fr-CH", {
-    day: "numeric", month: "long", year: "numeric"
-  }).format(new Date(`${date}T12:00:00`));
+  const formatDate = (date) => {
+    if (!date) return "À découvrir";
+    return new Intl.DateTimeFormat("fr-CH", {
+      day: "numeric", month: "long", year: "numeric"
+    }).format(new Date(`${date}T12:00:00`));
+  };
 
   const loadArticle = async () => {
     const articleContainer = document.querySelector(".article-main");
@@ -30,9 +33,11 @@ document.addEventListener("DOMContentLoaded", () => {
     const articleId = new URLSearchParams(window.location.search).get("id");
 
     try {
-      const response = await fetch("actualites.json");
+      const response = await fetch("data.json");
       if (!response.ok) throw new Error(`Erreur HTTP ${response.status}`);
-      const articles = await response.json();
+      const data = await response.json();
+      if (!Array.isArray(data.actualites)) throw new Error("Format des actualités invalide");
+      const articles = data.actualites;
       const article = articles.find((item) => item.id === articleId) || articles[0];
       if (!article) throw new Error("Aucune actualité disponible");
 
@@ -190,7 +195,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const text = document.createElement("p");
     text.textContent = window.location.protocol === "file:"
       ? "Les actualités ne peuvent pas être chargées depuis un fichier local. Ouvre le site avec Live Server."
-      : "Les actualités ne peuvent pas être chargées. Vérifie que actualites.json est publié à côté de cette page, puis réessaie.";
+      : "Les actualités ne peuvent pas être chargées. Vérifie que data.json est publié à côté de cette page, puis réessaie.";
     const retry = document.createElement("button");
     retry.className = "news-retry";
     retry.type = "button";
@@ -205,11 +210,11 @@ document.addEventListener("DOMContentLoaded", () => {
     newsGrid.setAttribute("aria-busy", "true");
     newsGrid.replaceChildren(createStateMessage("Chargement des actualités…", "news-loading"));
     try {
-      const response = await fetch("actualites.json");
+      const response = await fetch("data.json");
       if (!response.ok) throw new Error(`Erreur HTTP ${response.status}`);
       const data = await response.json();
-      if (!Array.isArray(data)) throw new Error("Format des actualités invalide");
-      renderNews(data);
+      if (!Array.isArray(data.actualites)) throw new Error("Format des actualités invalide");
+      renderNews(data.actualites);
     } catch (error) {
       console.error("Impossible de charger les actualités :", error);
       showNewsError();
